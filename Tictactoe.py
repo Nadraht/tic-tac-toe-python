@@ -210,6 +210,5 @@ def main():
             # If it was a draw, the one who was NEXT keeps the turn
             first_player = not first_player
 
+main()
 
-# main()
-print("dude \ngirl")
