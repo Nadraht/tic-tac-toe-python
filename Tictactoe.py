@@ -211,5 +211,5 @@ def main():
             first_player = not first_player
 
 
-main()
 # main()
+print("dude \ngirl")
